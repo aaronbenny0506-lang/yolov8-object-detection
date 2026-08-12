@@ -37,12 +37,12 @@ The annotated output is saved as `results.jpg` (or a custom name via
 
 ## Example Result
 
-`results.jpg` — detected 1 bus, 4 people, and a stop sign in the sample image,
+`results.jpg` : detected 1 bus, 4 people, and a stop sign in the sample image
 with bounding boxes and confidence scores drawn on it.
 
 ## Files
 
-- `detect.py` — main detection script
-- `requirements.txt` — Python dependencies
-- `results.jpg` — example output with detections drawn
-- `bus.jpg` — sample input image used to generate `results.jpg`
+- `detect.py` : main detection script
+- `requirements.txt` : Python dependencies
+- `results.jpg` : example output with detections drawn
+- `bus.jpg` : sample input image used to generate `results.jpg`
